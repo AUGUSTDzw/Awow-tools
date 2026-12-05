@@ -1,0 +1,42 @@
+{
+    "version": "1.1.5",
+    "description": "Lume Windows 桌面美化客户端：壁纸、桌面组件、任务栏、Dock、灵动岛、音乐等",
+    "homepage": "https://github.com/HloongDev/Lumedesktop",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HloongDev/Lumedesktop/releases/download/v1.1.5/LumeSetup-1.1.5.exe",
+            "hash": "822256dca4628ce2eecc9287e4dc1a5fa483ea2e357e9c8241b2abeb3e0b37f9"
+        }
+    },
+    "depends": "innounp-unicode",
+    "installer": {
+        "script": [
+            "innounp -x -q -y \"-d$dir\" \"$dir\\LumeSetup-$version.exe\"",
+            "Move-Item \"$dir\\{app}\\*\" \"$dir\" -Force",
+            "Remove-Item \"$dir\\{app}\", \"$dir\\{tmp}\" -Force -Recurse",
+            "Remove-Item \"$dir\\LumeSetup-$version.exe\", \"$dir\\install_script.iss\" -Force"
+        ]
+    },
+    "shortcuts": [
+        [
+            "LumeShell.exe",
+            "Lume"
+        ]
+    ],
+    "persist": [
+        "Data",
+        "Wallpapers"
+    ],
+    "notes": "需要 Microsoft Edge WebView2 运行时（Windows 10/11 通常已自带，缺失时请单独安装）。账户、待办、音乐库与设置保存在 Data 目录，壁纸库在 Wallpapers 目录，两者在更新时保留。因使用便携式解包，未注册通知身份（toast），可能回退为桌面通知。",
+    "checkver": {
+        "github": "https://github.com/HloongDev/Lumedesktop"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/HloongDev/Lumedesktop/releases/download/v$version/LumeSetup-$version.exe"
+            }
+        }
+    }
+}
