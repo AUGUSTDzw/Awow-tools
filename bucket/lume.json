@@ -1,12 +1,12 @@
 {
-    "version": "1.1.5",
+    "version": "1.1.6",
     "description": "Lume Windows 桌面美化客户端：壁纸、桌面组件、任务栏、Dock、灵动岛、音乐等",
     "homepage": "https://github.com/HloongDev/Lumedesktop",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HloongDev/Lumedesktop/releases/download/v1.1.5/LumeSetup-1.1.5.exe",
-            "hash": "822256dca4628ce2eecc9287e4dc1a5fa483ea2e357e9c8241b2abeb3e0b37f9"
+            "url": "https://github.com/HloongDev/Lumedesktop/releases/download/v1.1.6/LumeSetup-1.1.6.exe",
+            "hash": "f2e5d85e15f4102e69e3e289204aa49f1039f32f6795127fb251b42135c50558"
         }
     },
     "depends": "innounp-unicode",
