@@ -1,0 +1,54 @@
+{
+    "version": "0.3.0",
+    "description": "十合一开源原生视频/直播/小说/有声书桌面客户端（抖音、红果短剧、TikTok、B站、YouTube、人人视频、TVBox、番茄小说、聚合直播、喜马拉雅），基于 Go + MyGo，无需 Electron 或安卓模拟器。",
+    "homepage": "https://github.com/margbug01/MyDouyin",
+    "license": "Apache-2.0",
+    "notes": [
+        "MyDouyin 内置应用内增量自更新（签名 Delta Update）。经 Scoop 安装后请统一使用 scoop update 管理版本，不要在应用内点升级，以免与 Scoop 的版本记录不一致。",
+        "红果短剧模式为 HEVC(H.265) 视频；未装 HEVC 解码器时可在应用内点「一键安装」微软官方免费 HEVC 视频扩展。若使用 Windows N/KN 精简版，请先安装 Media Feature Pack。",
+        "数据与配置保存在 %APPDATA%（os.UserConfigDir()），卸载或更新不会丢失，也无需 persist。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.0/mydouyin-0.3.0-windows-amd64.tar.gz",
+            "hash": "4231aa88ebe1dff6e8ac4a6a875206f1ec6ec254b6f1e7ad02587bc3379329ce"
+        },
+        "arm64": {
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.0/mydouyin-0.3.0-windows-arm64.tar.gz",
+            "hash": "b7dad415b5e1b6112ef8a7ba140f0b17862642e3c6fe0bfd647959ae4822d64f"
+        }
+    },
+    "bin": [
+        [
+            "MyDouyin.exe",
+            "mydouyin"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "MyDouyin.exe",
+            "MyDouyin"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/margbug01/MyDouyin"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/margbug01/MyDouyin/releases/download/v$version/mydouyin-$version-windows-amd64.tar.gz",
+                "hash": {
+                    "url": "https://github.com/margbug01/MyDouyin/releases/download/v$version/SHA256SUMS",
+                    "find": "([0-9a-fA-F]{64})\\s+mydouyin-$version-windows-amd64\\.tar\\.gz"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/margbug01/MyDouyin/releases/download/v$version/mydouyin-$version-windows-arm64.tar.gz",
+                "hash": {
+                    "url": "https://github.com/margbug01/MyDouyin/releases/download/v$version/SHA256SUMS",
+                    "find": "([0-9a-fA-F]{64})\\s+mydouyin-$version-windows-arm64\\.tar\\.gz"
+                }
+            }
+        }
+    }
+}
