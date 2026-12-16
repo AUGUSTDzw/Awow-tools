@@ -1,5 +1,5 @@
 {
-    "version": "0.3.19",
+    "version": "0.3.20",
     "description": "十合一开源原生视频/直播/小说/有声书桌面客户端（抖音、红果短剧、TikTok、B站、YouTube、人人视频、TVBox、番茄小说、聚合直播、喜马拉雅），基于 Go + MyGo，无需 Electron 或安卓模拟器。",
     "homepage": "https://github.com/margbug01/MyDouyin",
     "license": "Apache-2.0",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.19/mydouyin-0.3.19-windows-amd64.tar.gz",
-            "hash": "005a49657d0e5858e2ac8b0dd63179f96107b973066efd2befd0ebf7682cd32b"
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.20/mydouyin-0.3.20-windows-amd64.tar.gz",
+            "hash": "9497da309b96d132763cd6d1fe741daee3e1b362679ad01ad9f0f176b0f5c3e0"
         },
         "arm64": {
-            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.19/mydouyin-0.3.19-windows-arm64.tar.gz",
-            "hash": "4bc852729267557e37fcf39e23e325a0a842f1f92fd3fcd3eca3b16754439613"
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.20/mydouyin-0.3.20-windows-arm64.tar.gz",
+            "hash": "0bd7990a2d326dfd41378c1627427224b7bb3d5c63b06e1769c4917984dec8e4"
         }
     },
     "bin": [
