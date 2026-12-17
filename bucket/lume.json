@@ -15,15 +15,21 @@
             "innounp -x -q -y \"-d$dir\" \"$dir\\LumeSetup-$version.exe\"",
             "Move-Item \"$dir\\{app}\\*\" \"$dir\" -Force",
             "Remove-Item \"$dir\\{app}\", \"$dir\\{tmp}\" -Force -Recurse",
-            "Remove-Item \"$dir\\LumeSetup-$version.exe\", \"$dir\\install_script.iss\" -Force"
+            "Remove-Item \"$dir\\LumeSetup-$version.exe\", \"$dir\\install_script.iss\" -Force",
+            "$startMenuDir = Join-Path $env:APPDATA 'Microsoft\\Windows\\Start Menu\\Programs\\Scoop Apps'",
+            "New-Item -ItemType Directory -Path $startMenuDir -Force | Out-Null",
+            "$shell = New-Object -ComObject WScript.Shell",
+            "$shortcut = $shell.CreateShortcut((Join-Path $startMenuDir 'Lume.lnk'))",
+            "$shortcut.TargetPath = Join-Path $dir 'LumeShell.exe'",
+            "$shortcut.WorkingDirectory = $dir",
+            "$shortcut.Save()"
         ]
     },
-    "shortcuts": [
-        [
-            "LumeShell.exe",
-            "Lume"
+    "uninstaller": {
+        "script": [
+            "Remove-Item (Join-Path $env:APPDATA 'Microsoft\\Windows\\Start Menu\\Programs\\Scoop Apps\\Lume.lnk') -Force -ErrorAction SilentlyContinue"
         ]
-    ],
+    },
     "persist": [
         "Data",
         "Wallpapers"
