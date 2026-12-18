@@ -1,5 +1,5 @@
 {
-    "version": "2.19.5",
+    "version": "2.20.0",
     "description": "免费、极简、轻量且高性能的C盘清理工具",
     "homepage": "https://github.com/Chunyu33/light-c",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.5/LightC_2.19.5_x64-setup.exe#/dl.7z",
-            "hash": "690b77003e4647a2690912cf6f98fc691c5c57f1fafbd98456f7f6397e494bf4",
+            "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.0/LightC_2.20.0_x64-setup.exe#/dl.7z",
+            "hash": "d4eb94ea2d3108f33d47d88baa7a39557776c4db850157572610bd41de2ed4df",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse"
         }
     },
