@@ -1,12 +1,12 @@
 {
-    "version": "0.15.549",
+    "version": "0.15.893",
     "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent and a genoffice CLI",
     "homepage": "https://genoffice.ai/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://ghproxy.net/https://github.com/genspark-ai/genoffice/releases/download/v0.15.549/GenOfficeSetup-v0.15.549-x64.exe#/dl.7z",
-            "hash": "5604850f818ac6dcf45ddfc1c55b08231e694a30789c4b8516d324a8ce5af365",
+            "url": "https://ghproxy.net/https://github.com/genspark-ai/genoffice/releases/download/v0.15.893/GenOfficeSetup-v0.15.893-x64.exe#/dl.7z",
+            "hash": "ef21df370a1c790e4f87a16186f54b744303cc287892201f455bc285bd2252d6",
             "installer": {
                 "script": [
                     "Expand-7ZipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
